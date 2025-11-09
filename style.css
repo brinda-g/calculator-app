@@ -1,3 +1,51 @@
-body { font-family: Arial; background:#f5f5f5; text-align:center; margin-top:50px; }
-input, select, button, output { font-size:18px; margin:5px; padding:5px; }
-button { background:black; color:white; border:none; cursor:pointer; }
+:root {
+    --bg: #f5f5f5;
+    --fg: #111;
+    --btn-bg: #000;
+    --btn-fg: #fff;
+  }
+  
+  body.dark {
+    --bg: #0f172a;
+    --fg: #e5e7eb;
+    --btn-bg: #1f2937;
+    --btn-fg: #e5e7eb;
+  }
+  
+  body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: var(--bg);
+    color: var(--fg);
+    text-align: center;
+    margin: 60px auto;
+    transition: background .3s, color .3s;
+  }
+  
+  input, select, button, output {
+    font-size: 18px;
+    margin: 6px;
+    padding: 8px 10px;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+  }
+  
+  button {
+    background: var(--btn-bg);
+    color: var(--btn-fg);
+    cursor: pointer;
+    transition: background .2s, transform .1s;
+  }
+  
+  button:hover { background: #333; transform: scale(1.02); }
+  #toggle-theme { margin-bottom: 15px; }
+  
+  output {
+    display: inline-block;
+    min-width: 120px;
+    background: rgba(0,0,0,.08);
+    border-radius: 8px;
+    color: var(--fg);
+    text-align: center;
+    font-weight: bold;
+  }

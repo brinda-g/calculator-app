@@ -11,3 +11,11 @@ document.getElementById('equals').addEventListener('click', () => {
     }
     document.getElementById('result').textContent = result;
   });
+
+// ------------------------------
+// Dark Mode toggle logic
+// ------------------------------
+const toggle = document.getElementById('toggle-theme');
+toggle.addEventListener('click', () => {
+  document.body.classList.toggle('dark');
+});
